@@ -31,12 +31,12 @@
 // console.log(b);
 
 // Q3. Object Destructuring with Renaming
-const student = {
-    name: "Areeb",
-    age: 19,
-    course: "BSCS",
-    university: "Ilma University"
-};
+// const student = {
+//     name: "Areeb",
+//     age: 19,
+//     course: "BSCS",
+//     university: "Ilma University"
+// };
 
 
 // Tasks:
@@ -45,10 +45,10 @@ const student = {
 // 3. age ko studentAge variable mein store karo.
 // 4. Variables print karo.
 
-const {name:studentName,course:studentCourse,age:studentAge } = student;
-console.log(studentName);
-console.log(studentAge);
-console.log(studentCourse);
+// const {name:studentName,course:studentCourse,age:studentAge } = student;
+// console.log(studentName);
+// console.log(studentAge);
+// console.log(studentCourse);
 
 
 // 4. Default Values in Destructuring
@@ -72,7 +72,7 @@ console.log(copy);
 
 
 // Q5. Array Rest Operator
-const numbers = [5, 10, 15, 20, 25, 30];
+// const numbers = [5, 10, 15, 20, 25, 30];
 
 
 // Tasks:
@@ -81,10 +81,10 @@ const numbers = [5, 10, 15, 20, 25, 30];
 // 3. Baqi saare numbers ko remainingNumbers mein collect karo.
 // 4. Teeno variables print karo.
 
-const [fisrt,second,...remaining] = numbers
-console.log(fisrt);
-console.log(second);
-console.log(remaining);
+// const [fisrt,second,...remaining] = numbers
+// console.log(fisrt);
+// console.log(second);
+// console.log(remaining);
 
 
 
@@ -156,3 +156,71 @@ const backend = ["Node.js", "Express.js", "MongoDB"];
 
 const fullStack = [...frontend,...backend];
 console.log(fullStack);
+
+
+// Q10. Spread with Objects
+// const student = {
+//     name: "Areeb",
+//     age: 19,
+//     course: "BSCS"
+// };
+
+
+// Tasks:
+// 1. Spread operator se original object ki copy banao.
+// 2. Copy mein age 20 kar do.
+// 3. Copy mein city: "Karachi" add karo.
+// 4. Original aur updated object dono print karo.
+// 5. Verify karo ke original object ki age 19 hi hai.
+
+// const copyStudent = {
+//     ...student,
+//     age :20,
+//     city: "karachi",
+// }
+// console.log(student);
+// console.log(copyStudent);
+
+
+// Final Challenge — Student Management
+// Advanced
+// Ab ek practical problem solve karo jisme teeno concepts use honge.
+
+// Tumhein ye data diya gaya hai:
+const student = {
+    id: 101,
+    name: "Areeb",
+    age: 19,
+    skills: ["HTML", "CSS", "JavaScript"],
+    address: {
+        city: "Karachi",
+        country: "Pakistan"
+    }
+};
+
+
+// Requirements:
+// 1. Object destructuring se name aur age extract karo.
+// 2. Nested destructuring se city extract karo.
+// 3. Skills array mein se first skill separately extract karo aur remaining skills Rest operator se collect karo.
+// 4. Spread operator use karke skills array ki copy banao aur usmein "React" add karo.
+// 5. Spread operator use karke student object ki copy banao aur usmein isEnrolled: true add karo.
+// 6. Original student object aur updated object dono print karo.
+
+const {name,age} = student;
+console.log(name);
+console.log(age);
+const {city} = student.address;
+console.log(city);
+const [first,...remaining] = student.skills;
+console.log(first);
+console.log(remaining);
+const copySkills = [...student.skills,"React"];
+console.log(copySkills);
+const StudentCopy = {
+    ...student,
+    isEnrolled : true,
+}
+console.log(student);
+console.log(StudentCopy);
+
