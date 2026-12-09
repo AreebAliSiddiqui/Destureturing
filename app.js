@@ -7,12 +7,12 @@
 // 1. Destructuring use karke first, second aur third fruit separate variables mein store karo.
 // 2. Teeno variables console mein print karo.
 
-const fruits = ["Apple", "Banana", "Mango", "Orange"];
+// const fruits = ["Apple", "Banana", "Mango", "Orange"];
 
-const [fisrt,second,third] = fruits;
-console.log(fisrt);
-console.log(second);
-console.log(third);
+// const [fisrt,second,third] = fruits;
+// console.log(fisrt);
+// console.log(second);
+// console.log(third);
 
 
 // Q2. Skipping Array Values
@@ -25,10 +25,10 @@ console.log(third);
 // 3. Third value ko b mein store karo.
 // 4. Remaining values ko ignore kar
 
-const numbers = [10, 20, 30, 40, 50];
-const [a,,b] = numbers
-console.log(a);
-console.log(b);
+// const numbers = [10, 20, 30, 40, 50];
+// const [a,,b] = numbers
+// console.log(a);
+// console.log(b);
 
 // Q3. Object Destructuring with Renaming
 const student = {
@@ -80,3 +80,79 @@ const numbers = [5, 10, 15, 20, 25, 30];
 // 2. Second number ko secondNumber mein store karo.
 // 3. Baqi saare numbers ko remainingNumbers mein collect karo.
 // 4. Teeno variables print karo.
+
+const [fisrt,second,...remaining] = numbers
+console.log(fisrt);
+console.log(second);
+console.log(remaining);
+
+
+
+// Q6. Rest Operator with Functions
+// Ek function banao jiska naam showSubjects ho.
+
+// Requirements:
+// 1. Function ka first parameter student ka name ho.
+// 2. Baqi saare parameters Rest Operator se collect hone chahiye.
+// 3. Student ka name print karo.
+// 4. Saare subjects ek array mein print karo.
+// Function ko is tarah call karna:
+// showSubjects("Areeb", "HTML", "CSS", "JavaScript", "React");
+
+function showSubjects(name,...subjects){
+   console.log(name);
+   console.log(subjects);
+   
+}
+showSubjects("Areeb", "HTML", "CSS", "JavaScript", "React");
+
+
+// Q7. Object Rest Destructuring
+const user = {
+    id: 101,
+    name: "Areeb",
+    email: "areeb@gmail.com",
+    password: "abc123",
+    city: "Karachi"
+};
+
+
+// Tasks:
+// 1. password ko separately extract karo.
+// 2. Rest operator ki madad se baqi properties ko userInfo naam ke object mein collect karo.
+// 3. Dono variables print karo.
+
+const {password,...userInfo} = user;
+console.log(password);
+console.log(userInfo);
+
+
+// Q8. Copy an Array Using Spread
+const originalArray = [10, 20, 30, 40];
+
+
+// Tasks:
+// 1. Spread operator use karke originalArray ki copy banao.
+// 2. Copy mein 50 aur 60 add karo.
+// 3. Original aur copied array dono print karo.
+// 4. Check karo ke original array change hua ya nahi.
+// Expected output:
+
+let copyArry = [...originalArray,50,60];
+console.log(originalArray);
+console.log(copyArry);
+
+
+// Q9. Merge Two Arrays
+const frontend = ["HTML", "CSS", "JavaScript"];
+
+const backend = ["Node.js", "Express.js", "MongoDB"];
+
+
+// Tasks:
+// 1. Spread operator use karke dono arrays merge karo.
+// 2. New array ka naam fullStack rakho.
+// 3. Complete array print karo.
+
+const fullStack = [...frontend,...backend];
+console.log(fullStack);
