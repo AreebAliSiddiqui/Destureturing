@@ -52,10 +52,11 @@
 
 
 // 4. Default Values in Destructuring
-const employee = {
-    name: "Ali",
-    salary: 50000
-};
+// const employee = {
+//     name: "Ali",
+//     salary: 50000,
+//     department:"Free"
+// };
 
 
 // Tasks:
@@ -63,11 +64,19 @@ const employee = {
 // 2. salary extract karo.
 // 3. department extract karo, lekin agar property available na ho toh default value "IT" honi chahiye.
 
-const copy = {
-    ...employee,
-    department:"IT"
-}
-console.log(copy);
+// const {name,salary,department = "IT"} = employee
+// console.log(name);
+// console.log(salary);
+// console.log(department);
+
+
+
+
+// const copy = {
+//     ...employee,
+//     department:"IT"
+// }
+// console.log(copy);
 
 
 
@@ -207,20 +216,73 @@ const student = {
 // 5. Spread operator use karke student object ki copy banao aur usmein isEnrolled: true add karo.
 // 6. Original student object aur updated object dono print karo.
 
-const {name,age} = student;
-console.log(name);
-console.log(age);
-const {city} = student.address;
-console.log(city);
-const [first,...remaining] = student.skills;
-console.log(first);
-console.log(remaining);
-const copySkills = [...student.skills,"React"];
-console.log(copySkills);
-const StudentCopy = {
-    ...student,
-    isEnrolled : true,
-}
-console.log(student);
-console.log(StudentCopy);
+// const {name,age} = student;
+// console.log(name);
+// console.log(age);
+// const {city} = student.address;
+// console.log(city);
+// const [first,...remaining] = student.skills;
+// console.log(first);
+// console.log(remaining);
+// const copySkills = [...student.skills,"React"];
+// console.log(copySkills);
+// const StudentCopy = {
+//     ...student,
+//     isEnrolled : true,
+// }
+// console.log(student);
+// console.log(StudentCopy);
 
+
+// Q1. Default Values in Destructuring
+// Ye object diya gaya hai:
+const product = {
+    name1: "Laptop",
+    price: 120000,
+    brand: "Dell"
+};
+
+
+// Tasks:
+// 1. name, price aur brand ko destructuring se extract karo.
+// 2. discount property bhi extract karo.
+// 3. Agar discount property object mein available nahi hai, toh uski default value 10 honi chahiye.
+// 4. Saari values console mein print karo.
+
+const {name1,price,brand,discount = 10} = product
+console.log(name1);
+console.log(price);
+console.log(brand);
+console.log(discount);
+
+
+// Q2. Nested Destructuring
+// Ye object diya gaya hai:
+
+const employee = {
+    name: "Ali",
+    age: 25,
+    address: {
+        city: "Karachi",
+        country: "Pakistan"
+    },
+    job: {
+        title: "Developer",
+        salary: 80000
+    }
+};
+
+
+// Tasks:
+// 1. name aur age extract karo.
+// 2. Nested destructuring se city aur country extract karo.
+// 3. job object se title aur salary extract karo.
+// 4. Saari values print karo.
+
+const {name,age,address:{city,country},job:{title,salary}} = employee
+console.log(name);
+console.log(city);
+console.log(age);
+console.log(country);
+console.log(title);
+console.log(salary);
