@@ -103,20 +103,37 @@ console.log(mySkills.size);
 // Marks: 80
 
 let studentData = new Map();
-studentData.set(101,{Ali:85})
-studentData.set(102,{Ahmed:72})
-studentData.set(103,{Sara:91})
-studentData.set(104,{Zain:65})
+studentData.set(101,{
+    name:"Ali",
+    marks:85
+})
+studentData.set(102,{
+    name:"Ahmed",
+    marks:72
+})
+studentData.set(103,{
+    name:"Sara",
+    marks:91
+})
+studentData.set(104,{
+    name:"Zain",
+    marks:65
+})
 console.log(studentData);
-console.log(studentData.get(103));
+console.log(studentData.get(103).marks);
 console.log(studentData.has(105));
-studentData.set(102,{Ahmed:80});
+studentData.set(102,{
+    name:"Ahmed",
+    marks:80
+});
 studentData.delete(104);
 console.log(studentData);
 console.log(studentData.size);
 
 for(let [key,value] of studentData){
- console.log(key,value);
+ console.log(`id ${key}`);
+ console.log(`Name ${value.name}`);
+ console.log(`Marks ${value.marks}`);
  
 }
 
