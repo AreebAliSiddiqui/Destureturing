@@ -146,3 +146,4 @@ studentData.set(obj,95)
 console.log(studentData.get(obj));
 studentData.clear()
 console.log(studentData.size);
+
