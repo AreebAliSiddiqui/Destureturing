@@ -195,19 +195,19 @@
 // calculateFinalPrice();
     
 
-function discount10(price){
-    return price - (price * 0.1);
-}
+// function discount10(price){
+//     return price - (price * 0.1);
+// }
 
 
-function discount20(price){
-    return price - (price * 0.2);
-}
+// function discount20(price){
+//     return price - (price * 0.2);
+// }
 
-function calculateFinalPrice(price,fn){
-    let total = fn(price);
-    console.log(total);
+// function calculateFinalPrice(price,fn){
+//     let total = fn(price);
+//     console.log(total);
     
-}
-calculateFinalPrice(500,discount10);
-calculateFinalPrice(500,discount20);
+// }
+// calculateFinalPrice(500,discount10);
+// calculateFinalPrice(500,discount20);
