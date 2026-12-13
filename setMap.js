@@ -161,8 +161,53 @@
 // })ddf
 // console.log(passedStudents);
 
-let numbers =[1,2,3,4,5,6,7,8,9];
-let total = numbers.reduce((accu,curEle)=>{
-    return accu + curEle
-})
-console.log(total);
+// let numbers =[1,2,3,4,5,6,7,8,9];
+// let total = numbers.reduce((accu,curEle)=>{
+//     return accu + curEle
+// })
+// console.log(total);
+
+
+// let productPrice = 500;
+
+// function discount10(){
+//     let discount = productPrice * 0.1;
+//     let totalPrice = productPrice - discount;
+//     console.log(totalPrice);
+    
+// }
+
+
+// function discount20(){
+//     let discount = productPrice * 0.2;
+//     let totalPrice = productPrice - discount;
+//     console.log(totalPrice);
+// }
+
+// function calculateFinalPrice(){
+//     let randomNum = Math.floor(Math.random() * 2);
+//     if(randomNum === 0){
+//         discount10();
+//     }else{
+//         discount20();
+//     }
+// }
+// calculateFinalPrice();
+    
+
+function discount10(price){
+    return price - (price * 0.1);
+}
+
+
+function discount20(price){
+    return price - (price * 0.2);
+}
+
+function calculateFinalPrice(price,fn){
+    let total = fn(price);
+    console.log(total);
+    
+}
+calculateFinalPrice(500,discount10);
+calculateFinalPrice(500,discount20);
