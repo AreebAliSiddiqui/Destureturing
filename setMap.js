@@ -227,24 +227,42 @@
 
 // console.log(a);
 
-function one() {
-    console.log("One");
+// function one() {
+//     console.log("One");
 
-    two();
+//     two();
 
-    console.log("Four");
+//     console.log("Four");
+// }
+
+// function two() {
+//     console.log("Two");
+
+//     three();
+
+//     console.log("Three completed");
+// }
+
+// function three() {
+//     console.log("Three");
+// }
+
+// one();
+
+
+function counter() {
+    let count = 0;
+
+    return function () {
+        count++;
+        return count;
+    };
 }
 
-function two() {
-    console.log("Two");
+const firstCounter = counter();
+const secondCounter = counter();
 
-    three();
-
-    console.log("Three completed");
-}
-
-function three() {
-    console.log("Three");
-}
-
-one();
+console.log(firstCounter());
+console.log(firstCounter());
+console.log(secondCounter());
+console.log(firstCounter());
