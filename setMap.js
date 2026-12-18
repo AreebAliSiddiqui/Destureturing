@@ -212,3 +212,17 @@
 // calculateFinalPrice(500,discount10);
 // calculateFinalPrice(500,discount20);
 // hhh
+
+console.log(a);
+
+var a = 10;
+
+function show() {
+    console.log(a);
+    var a = 20;
+    console.log(a);
+}
+
+show();
+
+console.log(a);
