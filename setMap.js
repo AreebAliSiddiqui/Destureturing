@@ -213,16 +213,38 @@
 // calculateFinalPrice(500,discount20);
 // hhh
 
-console.log(a);
+// console.log(a);
 
-var a = 10;
+// var a = 10;
 
-function show() {
-    console.log(a);
-    var a = 20;
-    console.log(a);
+// function show() {
+//     console.log(a);
+//     var a = 20;
+//     console.log(a);
+// }
+
+// show();
+
+// console.log(a);
+
+function one() {
+    console.log("One");
+
+    two();
+
+    console.log("Four");
 }
 
-show();
+function two() {
+    console.log("Two");
 
-console.log(a);
+    three();
+
+    console.log("Three completed");
+}
+
+function three() {
+    console.log("Three");
+}
+
+one();
