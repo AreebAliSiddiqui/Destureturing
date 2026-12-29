@@ -266,3 +266,5 @@ console.log(firstCounter());
 console.log(firstCounter());
 console.log(secondCounter());
 console.log(firstCounter());
+
+// sssks
